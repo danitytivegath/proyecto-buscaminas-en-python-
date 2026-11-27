@@ -1,9 +1,5 @@
 """
-Minesweeper - Proyecto Final (Introducción a la Programación)
-
-Buscaminas en consola con cuentas de usuario (contraseñas protegidas con
-hash y validación con expresiones regulares), cinco niveles de dificultad
-y una tabla de puntuaciones global.
+Minesweeper - Proyecto Final (IPRO)
 """
 
 import hashlib
@@ -95,7 +91,6 @@ def print_title(text):
 
 # ---------------------------------------------------------------
 # Seguridad y validación de usuarios
-# ---------------------------------------------------------------
 
 def hash_password(password):
     """Convierte la contraseña en un hash SHA-256 (texto de 64 caracteres).
@@ -134,7 +129,6 @@ def is_valid_password(password):
 
 # ---------------------------------------------------------------
 # Gestión de usuarios
-# ---------------------------------------------------------------
 
 def register_user(usernames, passwords, scores):
     """Crea una cuenta nueva validando el formato y rechazando usuarios repetidos."""
@@ -211,7 +205,6 @@ def show_leaderboard(usernames, scores):
 
 # ---------------------------------------------------------------
 # Lógica del juego
-# ---------------------------------------------------------------
 
 def place_mines(mine_board, rows, columns, mine_count, safe_row, safe_column):
     """Coloca las minas al azar y calcula las minas vecinas de cada casilla.
@@ -412,7 +405,6 @@ def play_minesweeper(user_index, scores):
 
 # ---------------------------------------------------------------
 # Menús
-# ---------------------------------------------------------------
 
 def game_menu(username, user_index, scores, usernames):
     """Menú que se muestra después de iniciar sesión correctamente."""
