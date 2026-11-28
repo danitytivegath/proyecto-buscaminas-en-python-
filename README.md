@@ -1,6 +1,6 @@
 # Minesweeper — Proyecto Final (IPRO)
 
-Juego de Buscaminas por consola en **Python** con sistema de cuentas de usuario, validación con expresiones regulares, contraseñas protegidas con hash SHA-256, cinco niveles de dificultad y tabla de puntuaciones ordenada por récordp.
+Juego de Buscaminas por consola en **Python** con sistema de cuentas de usuario, validación con expresiones regulares, contraseñas protegidas con hash SHA-256, cinco niveles de dificultad y tabla de puntuaciones ordenada por récord.
 
 ## Características
 - **Cuentas de usuario:** Registro e inicio de sesión usando listas paralelas (`usernames`, `passwords`, `scores`).
